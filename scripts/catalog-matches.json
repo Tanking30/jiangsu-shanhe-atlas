@@ -1,0 +1,1783 @@
+[
+  {
+    "code": "320102",
+    "name": "玄武湖",
+    "coordinates": [
+      118.798206,
+      32.073022
+    ],
+    "url": "https://zh.wikipedia.org/wiki/%E7%8E%84%E6%AD%A6%E6%B9%96",
+    "method": "维基百科条目定位点"
+  },
+  {
+    "code": "320104",
+    "name": "中华门",
+    "coordinates": [
+      118.7762395,
+      32.0145139
+    ],
+    "url": "https://www.openstreetmap.org/relation/11308636",
+    "method": "OpenStreetMap building/yes 定位点",
+    "matchedName": "中华门"
+  },
+  {
+    "code": "320105",
+    "name": "莫愁湖",
+    "coordinates": [
+      118.76205,
+      32.03549
+    ],
+    "url": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E6%84%81%E6%B9%96",
+    "method": "维基百科条目定位点"
+  },
+  {
+    "code": "320105",
+    "name": "南京眼",
+    "coordinates": [
+      118.6978826,
+      31.9970669
+    ],
+    "url": "https://www.openstreetmap.org/node/3281370485",
+    "method": "OpenStreetMap tourism/attraction 定位点",
+    "matchedName": "南京眼"
+  },
+  {
+    "code": "320106",
+    "name": "阅江楼",
+    "coordinates": [
+      118.7413236,
+      32.0961677
+    ],
+    "url": "https://www.openstreetmap.org/way/461035531",
+    "method": "OpenStreetMap man_made/tower 定位点",
+    "matchedName": "阅江楼"
+  },
+  {
+    "code": "320106",
+    "name": "颐和路",
+    "coordinates": [
+      118.7614006,
+      32.0652918
+    ],
+    "url": "https://www.openstreetmap.org/way/89567586",
+    "method": "OpenStreetMap highway/tertiary 定位点",
+    "matchedName": "颐和路"
+  },
+  {
+    "code": "320111",
+    "name": "珍珠泉旅游度假区",
+    "coordinates": [
+      118.6563854,
+      32.1299664
+    ],
+    "url": "https://www.openstreetmap.org/way/1062340502",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "珍珠泉旅游度假区"
+  },
+  {
+    "code": "320111",
+    "name": "求雨山文化园",
+    "coordinates": [
+      118.6134631,
+      32.0596228
+    ],
+    "url": "https://www.openstreetmap.org/way/361652070",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "求雨山文化园"
+  },
+  {
+    "code": "320113",
+    "name": "栖霞寺",
+    "coordinates": [
+      118.95416667,
+      32.15416667
+    ],
+    "url": "https://zh.wikipedia.org/wiki/%E6%A0%96%E9%9C%9E%E5%AF%BA",
+    "method": "维基百科条目定位点"
+  },
+  {
+    "code": "320113",
+    "name": "燕子矶",
+    "coordinates": [
+      118.82,
+      32.15
+    ],
+    "url": "https://zh.wikipedia.org/wiki/%E7%87%95%E5%AD%90%E7%9F%B6",
+    "method": "维基百科条目定位点"
+  },
+  {
+    "code": "320114",
+    "name": "雨花台",
+    "coordinates": [
+      118.7754,
+      31.999
+    ],
+    "url": "https://zh.wikipedia.org/wiki/%E9%9B%A8%E8%8A%B1%E5%8F%B0",
+    "method": "维基百科条目定位点"
+  },
+  {
+    "code": "320114",
+    "name": "南京科技馆",
+    "coordinates": [
+      118.778917,
+      31.9879638
+    ],
+    "url": "https://www.openstreetmap.org/way/120619857",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "南京科技馆"
+  },
+  {
+    "code": "320115",
+    "name": "牛首山",
+    "coordinates": [
+      118.7307045,
+      31.9074374
+    ],
+    "url": "https://www.openstreetmap.org/relation/4293790",
+    "method": "OpenStreetMap natural/wood 定位点",
+    "matchedName": "牛首山"
+  },
+  {
+    "code": "320115",
+    "name": "阳山碑材",
+    "coordinates": [
+      119.00055556,
+      32.06833333
+    ],
+    "url": "https://zh.wikipedia.org/wiki/%E9%99%BD%E5%B1%B1%E7%A2%91%E6%9D%90",
+    "method": "维基百科条目定位点"
+  },
+  {
+    "code": "320116",
+    "name": "金牛湖野生动物王国",
+    "coordinates": [
+      118.9622676,
+      32.4969518
+    ],
+    "url": "https://www.openstreetmap.org/way/1218789914",
+    "method": "OpenStreetMap tourism/theme_park 定位点",
+    "matchedName": "金牛湖野生动物王国"
+  },
+  {
+    "code": "320116",
+    "name": "桂子山石柱林",
+    "coordinates": [
+      118.9316692,
+      32.4626662
+    ],
+    "url": "https://www.openstreetmap.org/way/1081068362",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "桂子山石柱林景区"
+  },
+  {
+    "code": "320117",
+    "name": "天生桥",
+    "coordinates": [
+      118.9737112,
+      31.6367371
+    ],
+    "url": "https://www.openstreetmap.org/node/13088205899",
+    "method": "OpenStreetMap place/village 定位点",
+    "matchedName": "天生桥"
+  },
+  {
+    "code": "320117",
+    "name": "无想山",
+    "coordinates": [
+      119.0257236,
+      31.6068552
+    ],
+    "url": "https://www.openstreetmap.org/node/4761603144",
+    "method": "OpenStreetMap natural/peak 定位点",
+    "matchedName": "无想山"
+  },
+  {
+    "code": "320118",
+    "name": "高淳老街",
+    "coordinates": [
+      118.8643709,
+      31.3218966
+    ],
+    "url": "https://www.openstreetmap.org/way/1289261657",
+    "method": "OpenStreetMap tourism/attraction 定位点",
+    "matchedName": "高淳老街历史文化景区"
+  },
+  {
+    "code": "320118",
+    "name": "固城湖水慢城",
+    "coordinates": [
+      118.8882102,
+      31.2935273
+    ],
+    "url": "https://www.openstreetmap.org/way/884941870",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "固城湖水慢城"
+  },
+  {
+    "code": "320205",
+    "name": "荡口古镇",
+    "coordinates": [
+      120.548406,
+      31.5276102
+    ],
+    "url": "https://www.openstreetmap.org/way/329441181",
+    "method": "OpenStreetMap tourism/attraction 定位点",
+    "matchedName": "荡口古镇景区"
+  },
+  {
+    "code": "320205",
+    "name": "宛山湖",
+    "coordinates": [
+      120.5037461,
+      31.6058562
+    ],
+    "url": "https://www.openstreetmap.org/relation/3836937",
+    "method": "OpenStreetMap natural/water 定位点",
+    "matchedName": "宛山湖"
+  },
+  {
+    "code": "320206",
+    "name": "阳山",
+    "coordinates": [
+      120.1218248,
+      31.5944367
+    ],
+    "url": "https://www.openstreetmap.org/node/12147643477",
+    "method": "OpenStreetMap place/suburb 定位点",
+    "matchedName": "阳山"
+  },
+  {
+    "code": "320206",
+    "name": "礼社村",
+    "coordinates": [
+      120.163104,
+      31.7063533
+    ],
+    "url": "https://www.openstreetmap.org/node/5050424007",
+    "method": "OpenStreetMap place/village 定位点",
+    "matchedName": "礼舍村"
+  },
+  {
+    "code": "320213",
+    "name": "惠山古镇",
+    "coordinates": [
+      120.26799,
+      31.58302
+    ],
+    "url": "https://zh.wikipedia.org/wiki/%E6%83%A0%E5%B1%B1%E9%95%87%E7%A5%A0%E5%A0%82",
+    "method": "维基百科条目定位点"
+  },
+  {
+    "code": "320213",
+    "name": "清名桥古运河街区",
+    "coordinates": [
+      120.3125956,
+      31.5596901
+    ],
+    "url": "https://www.openstreetmap.org/way/298260074",
+    "method": "OpenStreetMap tourism/theme_park 定位点",
+    "matchedName": "清名桥古运河历史文化街区"
+  },
+  {
+    "code": "320214",
+    "name": "梅里古镇",
+    "coordinates": [
+      120.4315999,
+      31.5439923
+    ],
+    "url": "https://www.openstreetmap.org/way/920612653",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "梅里古镇"
+  },
+  {
+    "code": "320214",
+    "name": "鸿山遗址",
+    "coordinates": [
+      120.5042709,
+      31.4943513
+    ],
+    "url": "https://www.openstreetmap.org/way/488469273",
+    "method": "OpenStreetMap tourism/museum 定位点",
+    "matchedName": "鸿山遗址博物馆"
+  },
+  {
+    "code": "320281",
+    "name": "徐霞客故居",
+    "coordinates": [
+      120.31861111,
+      31.71222222
+    ],
+    "url": "https://zh.wikipedia.org/wiki/%E5%BE%90%E9%9C%9E%E5%AE%A2%E6%95%85%E5%B1%85%E5%8F%8A%E6%99%B4%E5%B1%B1%E5%A0%82%E7%9F%B3%E5%88%BB",
+    "method": "维基百科条目定位点"
+  },
+  {
+    "code": "320281",
+    "name": "鹅鼻嘴公园",
+    "coordinates": [
+      120.273536,
+      31.934621
+    ],
+    "url": "https://www.openstreetmap.org/relation/16642356",
+    "method": "OpenStreetMap landuse/forest 近似定位",
+    "matchedName": "鹅鼻嘴公园"
+  },
+  {
+    "code": "320282",
+    "name": "善卷洞",
+    "coordinates": [
+      119.6683832,
+      31.2997642
+    ],
+    "url": "https://www.openstreetmap.org/node/13089007449",
+    "method": "OpenStreetMap amenity/place_of_worship 定位点",
+    "matchedName": "善卷洞"
+  },
+  {
+    "code": "320282",
+    "name": "宜兴陶瓷博物馆",
+    "coordinates": [
+      119.825776,
+      31.261724
+    ],
+    "url": "https://www.openstreetmap.org/way/1255359940",
+    "method": "OpenStreetMap tourism/museum 定位点",
+    "matchedName": "宜兴陶瓷博物馆"
+  },
+  {
+    "code": "320302",
+    "name": "九里山",
+    "coordinates": [
+      117.1407114,
+      34.2900267
+    ],
+    "url": "https://www.openstreetmap.org/node/3388719753",
+    "method": "OpenStreetMap natural/peak 定位点",
+    "matchedName": "九里山"
+  },
+  {
+    "code": "320303",
+    "name": "狮子山汉楚王墓",
+    "coordinates": [
+      117.2194535,
+      34.246387
+    ],
+    "url": "https://www.openstreetmap.org/way/1425977059",
+    "method": "OpenStreetMap historic/tomb 定位点",
+    "matchedName": "狮子山汉楚王墓"
+  },
+  {
+    "code": "320303",
+    "name": "户部山",
+    "coordinates": [
+      117.1824802,
+      34.2578297
+    ],
+    "url": "https://www.openstreetmap.org/node/4614861951",
+    "method": "OpenStreetMap place/neighbourhood 定位点",
+    "matchedName": "户部山"
+  },
+  {
+    "code": "320305",
+    "name": "潘安湖",
+    "coordinates": [
+      117.3726078,
+      34.367749
+    ],
+    "url": "https://www.openstreetmap.org/relation/13445117",
+    "method": "OpenStreetMap water/lake 定位点",
+    "matchedName": "潘安湖"
+  },
+  {
+    "code": "320305",
+    "name": "凤鸣海公园",
+    "coordinates": [
+      117.502863,
+      34.4399146
+    ],
+    "url": "https://www.openstreetmap.org/way/1292662506",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "凤鸣海公园"
+  },
+  {
+    "code": "320311",
+    "name": "淮海战役烈士纪念塔",
+    "coordinates": [
+      117.1885254,
+      34.2355187
+    ],
+    "url": "https://www.openstreetmap.org/way/1217326889",
+    "method": "OpenStreetMap historic/monument 定位点",
+    "matchedName": "淮海战役烈士纪念塔"
+  },
+  {
+    "code": "320312",
+    "name": "无名山公园",
+    "coordinates": [
+      117.1719221,
+      34.180745
+    ],
+    "url": "https://www.openstreetmap.org/way/320914716",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "无名山公园"
+  },
+  {
+    "code": "320312",
+    "name": "徐州乐园",
+    "coordinates": [
+      117.1159363,
+      34.2289794
+    ],
+    "url": "https://www.openstreetmap.org/way/1363965631",
+    "method": "OpenStreetMap tourism/theme_park 定位点",
+    "matchedName": "徐州乐园"
+  },
+  {
+    "code": "320321",
+    "name": "丰县博物馆",
+    "coordinates": [
+      116.5898254,
+      34.700007
+    ],
+    "url": "https://www.openstreetmap.org/node/2694635354",
+    "method": "OpenStreetMap tourism/museum 定位点",
+    "matchedName": "丰县博物馆"
+  },
+  {
+    "code": "320321",
+    "name": "凤鸣公园",
+    "coordinates": [
+      116.5908234,
+      34.697353
+    ],
+    "url": "https://www.openstreetmap.org/way/540619132",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "凤鸣园"
+  },
+  {
+    "code": "320322",
+    "name": "安国湖国家湿地公园",
+    "coordinates": [
+      116.83694,
+      34.80542
+    ],
+    "url": "https://www.cepf.org.cn/gyxm/sthf/shequshidi/xmdtsqsd/202311/W020231103382454808451.pdf",
+    "method": "中华环境保护基金会项目报告第6页公布的公园经纬范围中心，仅作区域近似定位；不是入口；原报告未注明坐标基准",
+    "boundaryNote": "项目报告明确公园位于沛县安国镇；报告经纬范围中心与本版 OSM 边界匹配为铜山区。按报告保留沛县归属，未移动坐标或修改边界。该范围中心仅用于区域学习。"
+  },
+  {
+    "code": "320322",
+    "name": "黄金花海",
+    "coordinates": [
+      116.952264,
+      34.8201848
+    ],
+    "url": "https://www.openstreetmap.org/node/12404948349",
+    "method": "OpenStreetMap tourism/attraction 定位点",
+    "matchedName": "黄金花海"
+  },
+  {
+    "code": "320324",
+    "name": "水月禅寺",
+    "coordinates": [
+      117.8886433,
+      33.9254124
+    ],
+    "url": "https://www.openstreetmap.org/way/346289124",
+    "method": "OpenStreetMap amenity/place_of_worship 定位点",
+    "matchedName": "水月禅寺"
+  },
+  {
+    "code": "320324",
+    "name": "白塘河湿地公园",
+    "coordinates": [
+      117.8834829,
+      33.9212903
+    ],
+    "url": "https://www.openstreetmap.org/way/1058300148",
+    "method": "OpenStreetMap leisure/nature_reserve 定位点",
+    "matchedName": "白塘河湿地公园"
+  },
+  {
+    "code": "320381",
+    "name": "窑湾古镇",
+    "coordinates": [
+      118.0672443,
+      34.1741893
+    ],
+    "url": "https://www.openstreetmap.org/node/4076197790",
+    "method": "OpenStreetMap place/hamlet 定位点",
+    "matchedName": "窑湾古镇"
+  },
+  {
+    "code": "320381",
+    "name": "马陵山",
+    "coordinates": [
+      118.3443163,
+      34.1955521
+    ],
+    "url": "https://www.openstreetmap.org/node/9247912211",
+    "method": "OpenStreetMap tourism/attraction 定位点",
+    "matchedName": "马陵山风景名胜区"
+  },
+  {
+    "code": "320382",
+    "name": "艾山",
+    "coordinates": [
+      117.9634035,
+      34.5108272
+    ],
+    "url": "https://www.openstreetmap.org/node/9971486426",
+    "method": "OpenStreetMap natural/peak 定位点",
+    "matchedName": "艾山"
+  },
+  {
+    "code": "320382",
+    "name": "小萝卜头纪念馆",
+    "coordinates": [
+      117.8749604,
+      34.1800529
+    ],
+    "url": "https://www.openstreetmap.org/node/10095370231",
+    "method": "OpenStreetMap historic/monument 定位点",
+    "matchedName": "小萝卜头纪念馆"
+  },
+  {
+    "code": "320402",
+    "name": "红梅公园",
+    "coordinates": [
+      119.9691041,
+      31.7767151
+    ],
+    "url": "https://www.openstreetmap.org/way/229951145",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "红梅公园"
+  },
+  {
+    "code": "320404",
+    "name": "青枫公园",
+    "coordinates": [
+      119.8947445,
+      31.8004099
+    ],
+    "url": "https://www.openstreetmap.org/way/557868191",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "青枫公园"
+  },
+  {
+    "code": "320404",
+    "name": "篦箕巷",
+    "coordinates": [
+      119.9428209,
+      31.782334
+    ],
+    "url": "https://www.openstreetmap.org/way/671178238",
+    "method": "OpenStreetMap landuse/retail 定位点",
+    "matchedName": "篦箕巷"
+  },
+  {
+    "code": "320411",
+    "name": "常州博物馆",
+    "coordinates": [
+      119.9668571,
+      31.8110448
+    ],
+    "url": "https://www.openstreetmap.org/way/554739824",
+    "method": "OpenStreetMap tourism/museum 定位点",
+    "matchedName": "常州博物馆"
+  },
+  {
+    "code": "320411",
+    "name": "中华恐龙园",
+    "coordinates": [
+      119.9963602,
+      31.8254229
+    ],
+    "url": "https://www.openstreetmap.org/way/461360184",
+    "method": "OpenStreetMap tourism/theme_park 定位点",
+    "matchedName": "中华恐龙园"
+  },
+  {
+    "code": "320412",
+    "name": "滆湖",
+    "coordinates": [
+      119.7967,
+      31.5889
+    ],
+    "url": "https://zh.wikipedia.org/wiki/%E6%BB%86%E6%B9%96",
+    "method": "维基百科条目定位点"
+  },
+  {
+    "code": "320413",
+    "name": "华罗庚公园",
+    "coordinates": [
+      119.5759759,
+      31.7433619
+    ],
+    "url": "https://www.openstreetmap.org/way/663837630",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "华罗庚公园"
+  },
+  {
+    "code": "320413",
+    "name": "东方盐湖城",
+    "coordinates": [
+      119.3371816,
+      31.7663684
+    ],
+    "url": "https://www.openstreetmap.org/way/650436183",
+    "method": "OpenStreetMap tourism/theme_park 定位点",
+    "matchedName": "东方盐湖城"
+  },
+  {
+    "code": "320481",
+    "name": "天目湖",
+    "coordinates": [
+      119.41666667,
+      31.28333333
+    ],
+    "url": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E7%9B%AE%E6%B9%96",
+    "method": "维基百科条目定位点"
+  },
+  {
+    "code": "320481",
+    "name": "南山竹海",
+    "coordinates": [
+      119.52777778,
+      31.17555556
+    ],
+    "url": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E7%9B%AE%E6%B9%96%E5%8D%97%E5%B1%B1%E7%AB%B9%E6%B5%B7%E6%99%AF%E5%8C%BA",
+    "method": "维基百科条目定位点"
+  },
+  {
+    "code": "320505",
+    "name": "苏州博物馆西馆",
+    "coordinates": [
+      120.5435243,
+      31.2911302
+    ],
+    "url": "https://www.openstreetmap.org/relation/17918221",
+    "method": "OpenStreetMap tourism/museum 定位点",
+    "matchedName": "苏州博物馆西馆"
+  },
+  {
+    "code": "320505",
+    "name": "苏州太湖国家湿地公园",
+    "coordinates": [
+      120.3569672,
+      31.323341
+    ],
+    "url": "https://www.openstreetmap.org/way/296654144",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "苏州太湖国家湿地公园"
+  },
+  {
+    "code": "320506",
+    "name": "穹窿山",
+    "coordinates": [
+      120.4237,
+      31.2635
+    ],
+    "url": "https://zh.wikipedia.org/wiki/%E7%A9%B9%E7%AA%BF%E5%B1%B1",
+    "method": "维基百科条目定位点"
+  },
+  {
+    "code": "320506",
+    "name": "甪直古镇",
+    "coordinates": [
+      120.86268,
+      31.27359
+    ],
+    "url": "https://zh.wikipedia.org/wiki/%E7%94%AA%E7%9B%B4%E9%95%87",
+    "method": "维基百科条目定位点"
+  },
+  {
+    "code": "320507",
+    "name": "荷塘月色湿地公园",
+    "coordinates": [
+      120.5786097,
+      31.4108821
+    ],
+    "url": "https://www.openstreetmap.org/way/799838322",
+    "method": "OpenStreetMap natural/wetland 定位点",
+    "matchedName": "荷塘月色湿地公园"
+  },
+  {
+    "code": "320507",
+    "name": "冯梦龙村",
+    "coordinates": [
+      120.5204057,
+      31.4546958
+    ],
+    "url": "https://www.openstreetmap.org/node/5599617943",
+    "method": "OpenStreetMap place/village 定位点",
+    "matchedName": "冯梦龙村"
+  },
+  {
+    "code": "320509",
+    "name": "同里古镇",
+    "coordinates": [
+      120.71813,
+      31.15111
+    ],
+    "url": "https://zh.wikipedia.org/wiki/%E5%90%8C%E9%87%8C%E9%95%87",
+    "method": "维基百科条目定位点"
+  },
+  {
+    "code": "320509",
+    "name": "黎里古镇",
+    "coordinates": [
+      120.845,
+      31.04038
+    ],
+    "url": "https://zh.wikipedia.org/wiki/%E9%BB%8E%E9%87%8C%E9%95%87",
+    "method": "维基百科条目定位点"
+  },
+  {
+    "code": "320581",
+    "name": "虞山",
+    "coordinates": [
+      120.6974391,
+      31.6708011
+    ],
+    "url": "https://www.openstreetmap.org/node/7704596061",
+    "method": "OpenStreetMap natural/peak 定位点",
+    "matchedName": "虞山"
+  },
+  {
+    "code": "320581",
+    "name": "沙家浜",
+    "coordinates": [
+      120.8010666,
+      31.5558199
+    ],
+    "url": "https://www.openstreetmap.org/node/7735586267",
+    "method": "OpenStreetMap tourism/attraction 定位点",
+    "matchedName": "沙家浜风景区"
+  },
+  {
+    "code": "320582",
+    "name": "香山",
+    "coordinates": [
+      120.3908777,
+      31.9318084
+    ],
+    "url": "https://www.openstreetmap.org/way/998781192",
+    "method": "OpenStreetMap natural/wood 定位点",
+    "matchedName": "香山"
+  },
+  {
+    "code": "320582",
+    "name": "暨阳湖",
+    "coordinates": [
+      120.5327123,
+      31.8477515
+    ],
+    "url": "https://www.openstreetmap.org/relation/3650120",
+    "method": "OpenStreetMap water/lake 定位点",
+    "matchedName": "暨阳湖"
+  },
+  {
+    "code": "320583",
+    "name": "周庄古镇",
+    "coordinates": [
+      120.8455794,
+      31.1152718
+    ],
+    "url": "https://www.openstreetmap.org/way/807944466",
+    "method": "OpenStreetMap tourism/attraction 定位点",
+    "matchedName": "周庄古镇景区"
+  },
+  {
+    "code": "320583",
+    "name": "亭林园",
+    "coordinates": [
+      120.9439078,
+      31.3923461
+    ],
+    "url": "https://www.openstreetmap.org/way/332119716",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "亭林园"
+  },
+  {
+    "code": "320585",
+    "name": "沙溪古镇",
+    "coordinates": [
+      121.06079,
+      31.56883
+    ],
+    "url": "https://zh.wikipedia.org/wiki/%E6%B2%99%E6%BA%AA%E9%95%87%20(%E5%A4%AA%E4%BB%93%E5%B8%82)",
+    "method": "维基百科条目定位点"
+  },
+  {
+    "code": "320585",
+    "name": "浏河古镇",
+    "coordinates": [
+      121.26636,
+      31.50445
+    ],
+    "url": "https://zh.wikipedia.org/wiki/%E6%B5%8F%E6%B2%B3%E9%95%87",
+    "method": "维基百科条目定位点"
+  },
+  {
+    "code": "320612",
+    "name": "南山湖公园",
+    "coordinates": [
+      121.088344,
+      32.0612277
+    ],
+    "url": "https://www.openstreetmap.org/way/371539532",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "南山湖公园"
+  },
+  {
+    "code": "320612",
+    "name": "洲际绿博园",
+    "coordinates": [
+      120.9620243,
+      32.0269303
+    ],
+    "url": "https://www.openstreetmap.org/way/319112486",
+    "method": "OpenStreetMap tourism/theme_park 定位点",
+    "matchedName": "绿博园"
+  },
+  {
+    "code": "320614",
+    "name": "卞之琳艺术馆",
+    "coordinates": [
+      121.3757366,
+      31.856365
+    ],
+    "url": "https://www.openstreetmap.org/way/1362261628",
+    "method": "OpenStreetMap tourism/museum 定位点",
+    "matchedName": "卞之琳艺术馆"
+  },
+  {
+    "code": "320614",
+    "name": "江海博物馆",
+    "coordinates": [
+      121.1782724,
+      31.8659552
+    ],
+    "url": "https://www.openstreetmap.org/way/1558276472",
+    "method": "OpenStreetMap landuse/commercial 近似定位",
+    "matchedName": "江海博物馆"
+  },
+  {
+    "code": "320623",
+    "name": "国清寺",
+    "coordinates": [
+      121.1648532,
+      32.2947727
+    ],
+    "url": "https://www.openstreetmap.org/way/934719499",
+    "method": "OpenStreetMap amenity/place_of_worship 定位点",
+    "matchedName": "国清寺"
+  },
+  {
+    "code": "320623",
+    "name": "小洋口",
+    "coordinates": [
+      121.0403703,
+      32.5642569
+    ],
+    "url": "https://www.openstreetmap.org/node/11989506126",
+    "method": "OpenStreetMap place/locality 定位点",
+    "matchedName": "小洋口"
+  },
+  {
+    "code": "320681",
+    "name": "启东博物馆",
+    "coordinates": [
+      121.6365914,
+      31.7826024
+    ],
+    "url": "https://www.openstreetmap.org/way/1236533719",
+    "method": "OpenStreetMap tourism/museum 定位点",
+    "matchedName": "启东博物馆"
+  },
+  {
+    "code": "320681",
+    "name": "圆陀角",
+    "coordinates": [
+      121.8918991,
+      31.700567
+    ],
+    "url": "https://www.openstreetmap.org/relation/17600119",
+    "method": "OpenStreetMap tourism/viewpoint 定位点",
+    "matchedName": "圆陀角旅游度假区-大禹公园"
+  },
+  {
+    "code": "320682",
+    "name": "水绘园",
+    "coordinates": [
+      120.56444444,
+      32.39805556
+    ],
+    "url": "https://zh.wikipedia.org/wiki/%E6%B0%B4%E7%BB%98%E5%9B%AD",
+    "method": "维基百科条目定位点"
+  },
+  {
+    "code": "320682",
+    "name": "定慧禅寺",
+    "coordinates": [
+      120.5676441,
+      32.3912425
+    ],
+    "url": "https://www.openstreetmap.org/way/444359528",
+    "method": "OpenStreetMap amenity/place_of_worship 定位点",
+    "matchedName": "定慧禅寺"
+  },
+  {
+    "code": "320685",
+    "name": "苏中七战七捷纪念馆",
+    "coordinates": [
+      120.4701474,
+      32.5377292
+    ],
+    "url": "https://www.openstreetmap.org/way/447343353",
+    "method": "OpenStreetMap tourism/museum 定位点",
+    "matchedName": "苏中七战七捷纪念馆"
+  },
+  {
+    "code": "320685",
+    "name": "青墩遗址博物馆",
+    "coordinates": [
+      120.249792,
+      32.6119425
+    ],
+    "url": "https://www.openstreetmap.org/way/1417738573",
+    "method": "OpenStreetMap tourism/museum 定位点",
+    "matchedName": "青墩遗址博物馆"
+  },
+  {
+    "code": "320703",
+    "name": "海上云台山",
+    "coordinates": [
+      119.3963798,
+      34.7212037
+    ],
+    "url": "https://www.openstreetmap.org/node/11951594814",
+    "method": "OpenStreetMap natural/peak 定位点",
+    "matchedName": "海上云台山"
+  },
+  {
+    "code": "320706",
+    "name": "孔望山",
+    "coordinates": [
+      119.1697075,
+      34.567812
+    ],
+    "url": "https://www.openstreetmap.org/node/13988094686",
+    "method": "OpenStreetMap natural/peak 定位点",
+    "matchedName": "孔望山"
+  },
+  {
+    "code": "320707",
+    "name": "抗日山",
+    "coordinates": [
+      118.8517392,
+      34.8931297
+    ],
+    "url": "https://www.openstreetmap.org/node/7659737638",
+    "method": "OpenStreetMap natural/peak 定位点",
+    "matchedName": "抗日山"
+  },
+  {
+    "code": "320707",
+    "name": "青口生态公园",
+    "coordinates": [
+      119.1024356,
+      34.8399094
+    ],
+    "url": "https://www.openstreetmap.org/way/820325227",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "青口生态公园"
+  },
+  {
+    "code": "320722",
+    "name": "西双湖",
+    "coordinates": [
+      118.7278182,
+      34.5297119
+    ],
+    "url": "https://www.openstreetmap.org/relation/2709877",
+    "method": "OpenStreetMap water/reservoir 定位点",
+    "matchedName": "西双湖水库"
+  },
+  {
+    "code": "320722",
+    "name": "地球、人类与科学钻探科普馆",
+    "coordinates": [
+      118.6752396,
+      34.4055703
+    ],
+    "url": "https://www.openstreetmap.org/way/1340212965",
+    "method": "OpenStreetMap tourism/museum 定位点",
+    "matchedName": "地球、人类与科学钻探科普馆"
+  },
+  {
+    "code": "320723",
+    "name": "伊甸园",
+    "coordinates": [
+      119.3081814,
+      34.3122879
+    ],
+    "url": "https://www.openstreetmap.org/way/963450083",
+    "method": "OpenStreetMap tourism/theme_park 定位点",
+    "matchedName": "伊甸园"
+  },
+  {
+    "code": "320723",
+    "name": "潮河湾",
+    "coordinates": [
+      119.4556059,
+      34.2867638
+    ],
+    "url": "https://www.openstreetmap.org/way/1373092340",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "潮河湾风景区"
+  },
+  {
+    "code": "320724",
+    "name": "二郎神文化遗迹公园",
+    "coordinates": [
+      119.3199243,
+      34.1268638
+    ],
+    "url": "https://www.openstreetmap.org/way/345973944",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "二郎神文化遗址公园"
+  },
+  {
+    "code": "320724",
+    "name": "健康主题公园",
+    "coordinates": [
+      119.1611615,
+      34.1445571
+    ],
+    "url": "https://www.openstreetmap.org/way/1246122193",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "健康主题公园"
+  },
+  {
+    "code": "320804",
+    "name": "张纯如纪念馆",
+    "coordinates": [
+      119.055138,
+      33.6098188
+    ],
+    "url": "https://www.openstreetmap.org/way/1216432835",
+    "method": "OpenStreetMap tourism/museum 定位点",
+    "matchedName": "张纯如纪念馆"
+  },
+  {
+    "code": "320804",
+    "name": "中国南北地理分界线标志园",
+    "coordinates": [
+      119.0139965,
+      33.6200756
+    ],
+    "url": "https://www.openstreetmap.org/way/1227496618",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "中国南北地理分界线标志园"
+  },
+  {
+    "code": "320812",
+    "name": "清晏园",
+    "coordinates": [
+      119.0190237,
+      33.586378
+    ],
+    "url": "https://www.openstreetmap.org/way/1227360297",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "清晏园"
+  },
+  {
+    "code": "320812",
+    "name": "里运河文化长廊",
+    "coordinates": [
+      119.030783,
+      33.595155
+    ],
+    "url": "https://www.openstreetmap.org/node/11384833510",
+    "method": "OpenStreetMap tourism/attraction 定位点",
+    "matchedName": "里运河文化长廊"
+  },
+  {
+    "code": "320813",
+    "name": "洪泽湖古堰",
+    "coordinates": [
+      118.8765871,
+      33.3465972
+    ],
+    "url": "https://www.openstreetmap.org/node/12473660826",
+    "method": "OpenStreetMap historic/memorial 定位点",
+    "matchedName": "洪泽湖古堰纪事碑"
+  },
+  {
+    "code": "320813",
+    "name": "老子山温泉",
+    "coordinates": [
+      118.5946359,
+      33.190741
+    ],
+    "url": "https://www.openstreetmap.org/node/4316674754",
+    "method": "OpenStreetMap tourism/attraction 定位点",
+    "matchedName": "老子山温泉"
+  },
+  {
+    "code": "320826",
+    "name": "五岛湖公园",
+    "coordinates": [
+      119.2584224,
+      33.7684185
+    ],
+    "url": "https://www.openstreetmap.org/node/11332612222",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "五岛湖公园"
+  },
+  {
+    "code": "320826",
+    "name": "苏北小延安军旅小镇",
+    "coordinates": [
+      119.0792053,
+      33.8348199
+    ],
+    "url": "https://www.openstreetmap.org/way/1312876762",
+    "method": "OpenStreetMap historic/yes 定位点",
+    "matchedName": "苏北小延安军旅小镇"
+  },
+  {
+    "code": "320830",
+    "name": "明祖陵",
+    "coordinates": [
+      118.47222222,
+      33.08888889
+    ],
+    "url": "https://zh.wikipedia.org/wiki/%E6%98%8E%E7%A5%96%E9%99%B5",
+    "method": "维基百科条目定位点"
+  },
+  {
+    "code": "320830",
+    "name": "第一山景区",
+    "coordinates": [
+      118.4939425,
+      33.0182338
+    ],
+    "url": "https://www.openstreetmap.org/way/436515247",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "第一山景区"
+  },
+  {
+    "code": "320831",
+    "name": "尧想国",
+    "coordinates": [
+      119.1581781,
+      32.9421079
+    ],
+    "url": "https://www.openstreetmap.org/way/1377437767",
+    "method": "OpenStreetMap tourism/theme_park 定位点",
+    "matchedName": "尧想国"
+  },
+  {
+    "code": "320831",
+    "name": "金湖荷花荡",
+    "coordinates": [
+      119.2088172,
+      32.8694793
+    ],
+    "url": "https://www.openstreetmap.org/node/2702287752",
+    "method": "OpenStreetMap tourism/attraction 定位点",
+    "matchedName": "荷花荡"
+  },
+  {
+    "code": "320902",
+    "name": "盐城市博物馆",
+    "coordinates": [
+      120.1152756,
+      33.3819748
+    ],
+    "url": "https://www.openstreetmap.org/way/1231130280",
+    "method": "OpenStreetMap tourism/museum 定位点",
+    "matchedName": "盐城市博物馆"
+  },
+  {
+    "code": "320902",
+    "name": "黄海湿地博物馆",
+    "coordinates": [
+      120.1691502,
+      33.3838383
+    ],
+    "url": "https://www.openstreetmap.org/way/153970069",
+    "method": "OpenStreetMap tourism/museum 定位点",
+    "matchedName": "黄海湿地博物馆"
+  },
+  {
+    "code": "320903",
+    "name": "盐城植物园",
+    "coordinates": [
+      120.1789763,
+      33.3354424
+    ],
+    "url": "https://www.openstreetmap.org/way/538997832",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "盐城植物园"
+  },
+  {
+    "code": "320904",
+    "name": "银杏湖公园",
+    "coordinates": [
+      120.4470929,
+      33.1875436
+    ],
+    "url": "https://www.openstreetmap.org/way/431601573",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "银杏湖公园"
+  },
+  {
+    "code": "320921",
+    "name": "响水湖公园",
+    "coordinates": [
+      119.5977658,
+      34.1947233
+    ],
+    "url": "https://www.openstreetmap.org/way/987940654",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "响水湖公园"
+  },
+  {
+    "code": "320921",
+    "name": "东鸣湖",
+    "coordinates": [
+      119.605638,
+      34.1937051
+    ],
+    "url": "https://www.openstreetmap.org/way/987956714",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "东鸣湖"
+  },
+  {
+    "code": "320922",
+    "name": "清水湖公园",
+    "coordinates": [
+      119.8455855,
+      34.0197495
+    ],
+    "url": "https://www.openstreetmap.org/way/303571842",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "清水湖公园"
+  },
+  {
+    "code": "320922",
+    "name": "南湖广场",
+    "coordinates": [
+      119.8197487,
+      33.9928294
+    ],
+    "url": "https://www.openstreetmap.org/way/303573471",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "南湖广场"
+  },
+  {
+    "code": "320923",
+    "name": "益林战役纪念馆",
+    "coordinates": [
+      119.6160092,
+      33.5921092
+    ],
+    "url": "https://www.openstreetmap.org/way/1188394133",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "益林战役纪念馆"
+  },
+  {
+    "code": "320923",
+    "name": "白天鹅公园",
+    "coordinates": [
+      119.7870532,
+      33.7643368
+    ],
+    "url": "https://www.openstreetmap.org/way/244815556",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "白天鹅公园"
+  },
+  {
+    "code": "320924",
+    "name": "后羿公园",
+    "coordinates": [
+      120.2212004,
+      33.7667827
+    ],
+    "url": "https://www.openstreetmap.org/way/331614560",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "后羿公园"
+  },
+  {
+    "code": "320924",
+    "name": "千鹤湖公园",
+    "coordinates": [
+      120.2840856,
+      33.7605378
+    ],
+    "url": "https://www.openstreetmap.org/way/1065454462",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "千鹤湖公园"
+  },
+  {
+    "code": "320925",
+    "name": "双湖公园",
+    "coordinates": [
+      119.7758326,
+      33.4474222
+    ],
+    "url": "https://www.openstreetmap.org/way/310238838",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "双湖公园"
+  },
+  {
+    "code": "320925",
+    "name": "恒济三角桥",
+    "coordinates": [
+      119.6455169,
+      33.350275
+    ],
+    "url": "https://www.openstreetmap.org/node/11753145550",
+    "method": "OpenStreetMap tourism/attraction 定位点",
+    "matchedName": "恒济三角桥"
+  },
+  {
+    "code": "320981",
+    "name": "西溪天仙缘",
+    "coordinates": [
+      120.2809903,
+      32.8417401
+    ],
+    "url": "https://www.openstreetmap.org/way/1304870470",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "董永七仙女文化园"
+  },
+  {
+    "code": "320981",
+    "name": "黄海森林公园",
+    "coordinates": [
+      120.8265,
+      32.87224
+    ],
+    "url": "https://www.dongtai.gov.cn/module/download/downfile.jsp?classid=0&filename=1ce17aab419c4cca912122a714125c47.pdf",
+    "method": "东台市政府公开环评第14页海林片区经纬范围中心，仅作区域近似定位；不是入口；原报告未注明坐标基准"
+  },
+  {
+    "code": "321002",
+    "name": "何园",
+    "coordinates": [
+      119.44332,
+      32.38818806
+    ],
+    "url": "https://zh.wikipedia.org/wiki/%E4%BD%95%E5%9B%AD",
+    "method": "维基百科条目定位点"
+  },
+  {
+    "code": "321003",
+    "name": "汉广陵王墓博物馆",
+    "coordinates": [
+      119.4248635,
+      32.4265787
+    ],
+    "url": "https://www.openstreetmap.org/way/1549029152",
+    "method": "OpenStreetMap tourism/museum 定位点",
+    "matchedName": "汉广陵王墓博物馆"
+  },
+  {
+    "code": "321012",
+    "name": "郭村保卫战纪念馆",
+    "coordinates": [
+      119.7937149,
+      32.5197661
+    ],
+    "url": "https://www.openstreetmap.org/way/971672256",
+    "method": "OpenStreetMap historic/monument 定位点",
+    "matchedName": "郭村保卫战纪念馆"
+  },
+  {
+    "code": "321012",
+    "name": "南水北调源头公园",
+    "coordinates": [
+      119.5580481,
+      32.4001528
+    ],
+    "url": "https://www.openstreetmap.org/way/738490648",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "南水北调源头公园"
+  },
+  {
+    "code": "321023",
+    "name": "宝南湖公园",
+    "coordinates": [
+      119.3493514,
+      33.2100776
+    ],
+    "url": "https://www.openstreetmap.org/way/1231588315",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "宝南湖公园"
+  },
+  {
+    "code": "321023",
+    "name": "纵棹园",
+    "coordinates": [
+      119.3103604,
+      33.2367032
+    ],
+    "url": "https://www.openstreetmap.org/way/543900436",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "纵棹园"
+  },
+  {
+    "code": "321081",
+    "name": "捺山地质公园",
+    "coordinates": [
+      119.1512301,
+      32.4186978
+    ],
+    "url": "https://www.openstreetmap.org/node/13751544280",
+    "method": "OpenStreetMap natural/peak 定位点",
+    "matchedName": "捺山"
+  },
+  {
+    "code": "321081",
+    "name": "仪征博物馆",
+    "coordinates": [
+      119.1680682,
+      32.2714423
+    ],
+    "url": "https://www.openstreetmap.org/way/263050633",
+    "method": "OpenStreetMap tourism/museum 定位点",
+    "matchedName": "仪征市博物馆"
+  },
+  {
+    "code": "321084",
+    "name": "盂城驿",
+    "coordinates": [
+      119.4325,
+      32.7725
+    ],
+    "url": "https://zh.wikipedia.org/wiki/%E7%9B%82%E5%9F%8E%E9%A9%BF",
+    "method": "维基百科条目定位点"
+  },
+  {
+    "code": "321084",
+    "name": "镇国寺",
+    "coordinates": [
+      119.4259572,
+      32.7754806
+    ],
+    "url": "https://www.openstreetmap.org/node/12177731078",
+    "method": "OpenStreetMap historic/building 定位点",
+    "matchedName": "镇国寺塔"
+  },
+  {
+    "code": "321102",
+    "name": "北固山",
+    "coordinates": [
+      119.4521664,
+      32.2200564
+    ],
+    "url": "https://www.openstreetmap.org/node/3181077991",
+    "method": "OpenStreetMap natural/peak 定位点",
+    "matchedName": "北固山"
+  },
+  {
+    "code": "321111",
+    "name": "西津渡",
+    "coordinates": [
+      119.4251918,
+      32.2175397
+    ],
+    "url": "https://www.openstreetmap.org/node/13572851326",
+    "method": "OpenStreetMap tourism/attraction 定位点",
+    "matchedName": "西津渡清代小码头遗址"
+  },
+  {
+    "code": "321112",
+    "name": "米芾书法公园",
+    "coordinates": [
+      119.3859752,
+      32.1300452
+    ],
+    "url": "https://www.openstreetmap.org/way/1531003059",
+    "method": "OpenStreetMap tourism/theme_park 定位点",
+    "matchedName": "米芾书法公园"
+  },
+  {
+    "code": "321112",
+    "name": "新四军四县抗敌总会纪念馆",
+    "coordinates": [
+      119.3598443,
+      31.9162872
+    ],
+    "url": "https://www.openstreetmap.org/way/1411830683",
+    "method": "OpenStreetMap historic/monument 定位点",
+    "matchedName": "新四军四县抗敌总会纪念馆"
+  },
+  {
+    "code": "321181",
+    "name": "万善公园",
+    "coordinates": [
+      119.5810331,
+      31.9842551
+    ],
+    "url": "https://www.openstreetmap.org/way/307524646",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "万善公园"
+  },
+  {
+    "code": "321181",
+    "name": "九里季子庙",
+    "coordinates": [
+      119.4381143,
+      31.8917574
+    ],
+    "url": "https://www.openstreetmap.org/node/7125680412",
+    "method": "OpenStreetMap tourism/attraction 定位点",
+    "matchedName": "延陵季子文化旅游景区"
+  },
+  {
+    "code": "321182",
+    "name": "扬中园博园",
+    "coordinates": [
+      119.837048,
+      32.1976657
+    ],
+    "url": "https://www.openstreetmap.org/way/324132896",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "园艺博览园"
+  },
+  {
+    "code": "321182",
+    "name": "扬中博物馆",
+    "coordinates": [
+      119.7928043,
+      32.2208342
+    ],
+    "url": "https://www.openstreetmap.org/way/1187339725",
+    "method": "OpenStreetMap tourism/museum 定位点",
+    "matchedName": "扬中博物馆"
+  },
+  {
+    "code": "321183",
+    "name": "茅山望悠谷",
+    "coordinates": [
+      119.2816218,
+      31.8077023
+    ],
+    "url": "https://www.openstreetmap.org/way/1496963677",
+    "method": "OpenStreetMap tourism/theme_park 定位点",
+    "matchedName": "茅山望悠谷"
+  },
+  {
+    "code": "321183",
+    "name": "宝华山",
+    "coordinates": [
+      119.0728282,
+      32.1345745
+    ],
+    "url": "https://www.openstreetmap.org/node/5504159011",
+    "method": "OpenStreetMap natural/peak 定位点",
+    "matchedName": "宝华山"
+  },
+  {
+    "code": "321202",
+    "name": "梅兰芳纪念馆",
+    "coordinates": [
+      119.9253042,
+      32.4880279
+    ],
+    "url": "https://www.openstreetmap.org/way/1417732959",
+    "method": "OpenStreetMap tourism/attraction 定位点",
+    "matchedName": "梅园"
+  },
+  {
+    "code": "321203",
+    "name": "泰州海军舰艇文化园",
+    "coordinates": [
+      119.8940002,
+      32.2464094
+    ],
+    "url": "https://www.openstreetmap.org/node/9232654428",
+    "method": "OpenStreetMap tourism/museum 定位点",
+    "matchedName": "泰州海军舰艇文化园"
+  },
+  {
+    "code": "321203",
+    "name": "中国人民解放军海军诞生地纪念馆",
+    "coordinates": [
+      119.9726,
+      32.4269
+    ],
+    "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B%E6%B5%B7%E5%86%9B%E8%AF%9E%E7%94%9F%E5%9C%B0%E7%BA%AA%E5%BF%B5%E9%A6%86",
+    "method": "维基百科条目定位点"
+  },
+  {
+    "code": "321204",
+    "name": "溱潼古镇",
+    "coordinates": [
+      120.0926094,
+      32.6519105
+    ],
+    "url": "https://www.openstreetmap.org/way/1451338712",
+    "method": "OpenStreetMap tourism/attraction 定位点",
+    "matchedName": "溱潼古镇旅游景区"
+  },
+  {
+    "code": "321281",
+    "name": "拱极台公园",
+    "coordinates": [
+      119.8360178,
+      32.9420569
+    ],
+    "url": "https://www.openstreetmap.org/way/235459681",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "拱极台公园"
+  },
+  {
+    "code": "321281",
+    "name": "乌巾荡公园",
+    "coordinates": [
+      119.8326482,
+      32.9542166
+    ],
+    "url": "https://www.openstreetmap.org/way/848878490",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "乌巾荡公园"
+  },
+  {
+    "code": "321282",
+    "name": "马洲公园",
+    "coordinates": [
+      120.2731763,
+      31.9811391
+    ],
+    "url": "https://www.openstreetmap.org/way/560115288",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "马洲公园"
+  },
+  {
+    "code": "321282",
+    "name": "魁星阁",
+    "coordinates": [
+      120.2662434,
+      32.0170591
+    ],
+    "url": "https://www.openstreetmap.org/way/1529410278",
+    "method": "OpenStreetMap historic/building 定位点",
+    "matchedName": "魁星阁"
+  },
+  {
+    "code": "321283",
+    "name": "新四军黄桥战役纪念馆",
+    "coordinates": [
+      120.2206546,
+      32.257348
+    ],
+    "url": "https://www.openstreetmap.org/way/410559412",
+    "method": "OpenStreetMap tourism/museum 定位点",
+    "matchedName": "新四军黄桥战役纪念馆"
+  },
+  {
+    "code": "321283",
+    "name": "朱东润故居",
+    "coordinates": [
+      120.0188147,
+      32.1651084
+    ],
+    "url": "https://www.openstreetmap.org/node/7496511721",
+    "method": "OpenStreetMap historic/monument 定位点",
+    "matchedName": "朱东润故居"
+  },
+  {
+    "code": "321302",
+    "name": "宿迁市博物馆",
+    "coordinates": [
+      118.2933977,
+      33.9404834
+    ],
+    "url": "https://www.openstreetmap.org/node/8262100089",
+    "method": "OpenStreetMap tourism/museum 定位点",
+    "matchedName": "宿迁市博物馆"
+  },
+  {
+    "code": "321311",
+    "name": "梨园湾",
+    "coordinates": [
+      118.3804283,
+      33.9532695
+    ],
+    "url": "https://www.openstreetmap.org/node/8895195749",
+    "method": "OpenStreetMap tourism/attraction 定位点",
+    "matchedName": "梨园湾"
+  },
+  {
+    "code": "321322",
+    "name": "南湖公园",
+    "coordinates": [
+      118.7506011,
+      34.0942856
+    ],
+    "url": "https://www.openstreetmap.org/way/1027263206",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "南湖公园"
+  },
+  {
+    "code": "321322",
+    "name": "韩山",
+    "coordinates": [
+      118.966674,
+      34.2254489
+    ],
+    "url": "https://www.openstreetmap.org/node/8914228794",
+    "method": "OpenStreetMap natural/peak 定位点",
+    "matchedName": "韩山"
+  },
+  {
+    "code": "321323",
+    "name": "中国杨树博物馆",
+    "coordinates": [
+      118.6843135,
+      33.6830361
+    ],
+    "url": "https://www.openstreetmap.org/way/304945442",
+    "method": "OpenStreetMap tourism/museum 定位点",
+    "matchedName": "中国杨树博物馆"
+  },
+  {
+    "code": "321323",
+    "name": "妈祖文化园",
+    "coordinates": [
+      118.6927171,
+      33.6971441
+    ],
+    "url": "https://www.openstreetmap.org/way/1011139109",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "泗阳妈祖文化园"
+  },
+  {
+    "code": "321324",
+    "name": "穆墩岛景区",
+    "coordinates": [
+      118.4678495,
+      33.3209849
+    ],
+    "url": "https://www.openstreetmap.org/way/1198894439",
+    "method": "OpenStreetMap leisure/park 定位点",
+    "matchedName": "穆墩岛景区"
+  },
+  {
+    "code": "321324",
+    "name": "朱家岗烈士陵园",
+    "coordinates": [
+      118.3585468,
+      33.5757074
+    ],
+    "url": "https://www.openstreetmap.org/node/13439055333",
+    "method": "OpenStreetMap tourism/viewpoint 定位点",
+    "matchedName": "朱家岗烈士陵园"
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "checkedAt": "2026-09-24",
+  "addedPlaces": 164,
+  "totalPlaces": 190,
+  "selection": "优先选择具有文化、地理和公共教育意义且可核对位置的景点；不声称实时人气排名。",
+  "coordinateSources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "access": "官方对象 API / Nominatim 小批量已知名称定位 / VK Maps Overpass 公共实例一次性下载",
+      "url": "https://www.openstreetmap.org/copyright",
+      "license": "ODbL 1.0",
+      "licenseURL": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "overpassBaseTimestamp": "2026-09-24T14:11:48Z",
+      "notes": "发布条目逐点保留对象 URL；使用节点或对象的代表位置，不保证为入口。数据库衍生分发遵循 ODbL；本地缓存仅用于调研，网页不运行批量查询。"
+    },
+    {
+      "name": "Wikipedia geographic coordinates",
+      "url": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+      "license": "保留条目署名和原文许可；未复制原文或图片",
+      "notes": "使用条目地理位置，未下载付费图片。概述及学习提示为原创；原条目引文可沿链接复核。"
+    },
+    {
+      "name": "中华环境保护基金会公开项目报告",
+      "url": "https://www.cepf.org.cn/gyxm/sthf/shequshidi/xmdtsqsd/202311/W020231103382454808451.pdf",
+      "notes": "第6页安国湖范围，取经纬范围中心作为近似区域点；报告未注明坐标基准。只摘取地理事实，不复制或分发报告正文。与OSM县区面冲突已单独记录。"
+    },
+    {
+      "name": "东台市政府公开环评",
+      "url": "https://www.dongtai.gov.cn/module/download/downfile.jsp?classid=0&filename=1ce17aab419c4cca912122a714125c47.pdf",
+      "notes": "第14页黄海森林公园海林片区经纬范围，取范围中心作为近似区域点；报告未注明坐标基准。只摘取地理事实，不复制或分发报告正文。"
+    }
+  ],
+  "content": "原创概述和分主题学习方法；具体资料源逐条列出。没有现行门票、开放时间和实时交通承诺。",
+  "limits": {
+    "photosMissing": 171,
+    "photosPresent": 19,
+    "addedModels": 0,
+    "addedApproximateCoordinates": 164,
+    "boundaryExceptions": [
+      "安国湖国家湿地公园"
+    ]
+  }
+}
